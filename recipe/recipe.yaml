@@ -1,5 +1,5 @@
 context:
-  version: "2.6.4"
+  version: "2.8.5"
 
 package:
   name: dpsprep
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/kcroker/dpsprep/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: b68afedce707104980a42ddaad20fb150b5f7c77e81ff1c832aa83a2ffc9e758
+  sha256: bced40071eacfc778c35b89dbb7c722606cf4df21119d018a01e1386badffb2c
 
 build:
   number: 0
